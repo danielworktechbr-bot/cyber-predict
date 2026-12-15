@@ -1,0 +1,15 @@
+{
+  "mfa_absent": true,
+  "password_reuse": true,
+  "kev_exposed": true,
+  "patch_delayed": true,
+  "admin_port_open": false,
+  "backup_untested": true,
+  "backup_local_only": true,
+  "no_ir_plan": true,
+  "no_phishing_training": true,
+  "phishing_click_recent": false,
+  "no_asset_inventory": true,
+  "no_security_owner": false,
+  "shared_admin": false
+}

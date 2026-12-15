@@ -1,0 +1,6 @@
+[
+  {"cve": "CVE-EXEMPLO-001", "asset": "portal da empresa (internet)", "kev": true, "kev_ransomware": true, "epss": 0.42, "epss_percentile": 0.99, "cvss": 9.8, "exposed": true, "criticality": 5, "patch_available": true},
+  {"cve": "CVE-EXEMPLO-002", "asset": "VPN", "epss": 0.18, "epss_percentile": 0.97, "cvss": 8.1, "exposed": true, "criticality": 5, "patch_available": true},
+  {"cve": "CVE-EXEMPLO-003", "asset": "servidor interno de arquivos", "epss": 0.004, "epss_percentile": 0.60, "cvss": 7.5, "exposed": false, "criticality": 3, "patch_available": true},
+  {"cve": "CVE-EXEMPLO-004", "asset": "estação de trabalho", "epss": 0.001, "epss_percentile": 0.30, "cvss": 4.3, "exposed": false, "criticality": 2, "patch_available": true}
+]
