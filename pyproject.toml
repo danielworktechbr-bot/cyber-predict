@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyber-predict"
+version = "0.2.0"
+description = "Cyber Predict — análise preditiva de risco cibernético explicável para PMEs brasileiras (NIST CSF 2.0 e MITRE ATT&CK)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Medeiros" }]
+keywords = [
+    "ciberseguranca",
+    "risco",
+    "nist-csf",
+    "mitre-attack",
+    "epss",
+    "cisa-kev",
+    "vulnerabilidades",
+    "pme",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Portuguese (Brazilian)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+cyber-predict = "cyber_predict.cli:main"
+# Apelido de compatibilidade com o nome anterior do projeto.
+dexx-predict = "cyber_predict.cli:main"
+
+[tool.setuptools]
+packages = ["cyber_predict", "dexx_predict"]
