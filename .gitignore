@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+
+# Dados locais sensíveis — nunca versionar inventário/relatório real
+inventario*.csv
+inventario*.json
+relatorio*.md
+relatorio*.json
+kev*.json
+epss*.csv
+!examples/*.json
+
+# Ambiente e editores
+.env
+.idea/
+.vscode/
+.DS_Store
